@@ -59,3 +59,6 @@ name = "lustre_metrics"
 [[bench]]
 harness = false
 name = "scrape_memory_metrics"
+
+[lints]
+workspace = true
