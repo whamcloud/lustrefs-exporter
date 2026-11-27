@@ -141,6 +141,13 @@ mod test {
     }
 
     #[test]
+    fn test_export_param_ipv6() {
+        let result = mdt_interface().easy_parse("mdt.fs-MDT0000.exports.fd00:73:20::12@tcp.uuid=");
+
+        assert_eq!(result, Ok(("fs-MDT0000".to_string(), "")));
+    }
+
+    #[test]
     fn test_no_interface_clients() {
         let result = interface_clients()
             .easy_parse("mdt.fs-MDT0000.exports.0@lo.uuid=es01a-MDT0000-lwp-MDT0000_UUID\n")

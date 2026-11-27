@@ -81,6 +81,8 @@ mod tests {
                                 .map_err(|err| err.map_position(|p| p.translate_position(contents)))
                                 .unwrap();
 
+                            assert_eq!(result.1, "", "fixture {name} was not fully consumed");
+
                             assert_debug_snapshot!(format!("valid_fixture_{name}"), result);
                         }
                     }
