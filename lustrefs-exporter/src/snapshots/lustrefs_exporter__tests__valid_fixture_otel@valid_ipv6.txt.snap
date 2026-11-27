@@ -1,0 +1,420 @@
+---
+source: lustrefs-exporter/src/lib.rs
+expression: x
+input_file: lustre-collector/src/fixtures/valid/valid_ipv6.txt
+---
+# HELP lustre_health_healthy Indicates whether the Lustre server is healthy or not. 1 is healthy, 0 is unhealthy.
+# TYPE lustre_health_healthy gauge
+lustre_health_healthy{} 1
+# HELP lustre_lnet_mem_used Gives information about Lustre LNet memory usage.
+# TYPE lustre_lnet_mem_used gauge
+lustre_lnet_mem_used{} 68502114
+# HELP lustre_mem_used Gives information about Lustre memory usage.
+# TYPE lustre_mem_used gauge
+lustre_mem_used{} 252360147
+# HELP lustre_mem_used_max Gives information about Lustre maximum memory usage.
+# TYPE lustre_mem_used_max counter
+lustre_mem_used_max{} 255690931
+# HELP lustre_quota_hard The hard quota for a given component.
+# TYPE lustre_quota_hard gauge
+lustre_quota_hard{accounting="group",id="0",manager="dt",pool="",target="fs-QMT0000"} 0
+lustre_quota_hard{accounting="group",id="0",manager="md",pool="",target="fs-QMT0000"} 0
+lustre_quota_hard{accounting="project",id="0",manager="dt",pool="",target="fs-QMT0000"} 0
+lustre_quota_hard{accounting="project",id="0",manager="md",pool="",target="fs-QMT0000"} 0
+lustre_quota_hard{accounting="user",id="0",manager="dt",pool="",target="fs-QMT0000"} 0
+lustre_quota_hard{accounting="user",id="0",manager="md",pool="",target="fs-QMT0000"} 0
+# HELP lustre_quota_soft The soft quota for a given component.
+# TYPE lustre_quota_soft gauge
+lustre_quota_soft{accounting="group",id="0",manager="dt",pool="",target="fs-QMT0000"} 0
+lustre_quota_soft{accounting="group",id="0",manager="md",pool="",target="fs-QMT0000"} 0
+lustre_quota_soft{accounting="project",id="0",manager="dt",pool="",target="fs-QMT0000"} 0
+lustre_quota_soft{accounting="project",id="0",manager="md",pool="",target="fs-QMT0000"} 0
+lustre_quota_soft{accounting="user",id="0",manager="dt",pool="",target="fs-QMT0000"} 0
+lustre_quota_soft{accounting="user",id="0",manager="md",pool="",target="fs-QMT0000"} 0
+# HELP lustre_quota_granted The granted quota for a given component.
+# TYPE lustre_quota_granted gauge
+lustre_quota_granted{accounting="group",id="0",manager="dt",pool="",target="fs-QMT0000"} 0
+lustre_quota_granted{accounting="group",id="0",manager="md",pool="",target="fs-QMT0000"} 0
+lustre_quota_granted{accounting="project",id="0",manager="dt",pool="",target="fs-QMT0000"} 0
+lustre_quota_granted{accounting="project",id="0",manager="md",pool="",target="fs-QMT0000"} 0
+lustre_quota_granted{accounting="user",id="0",manager="dt",pool="",target="fs-QMT0000"} 0
+lustre_quota_granted{accounting="user",id="0",manager="md",pool="",target="fs-QMT0000"} 0
+# HELP lustre_quota_used_kbytes The hard quota for a given component.
+# TYPE lustre_quota_used_kbytes gauge
+lustre_quota_used_kbytes{accounting="group",component="mdt",id="0",target="fs-MDT0000"} 2276
+lustre_quota_used_kbytes{accounting="group",component="ost",id="0",target="fs-OST0000"} 2356
+lustre_quota_used_kbytes{accounting="group",component="ost",id="0",target="fs-OST0001"} 2356
+lustre_quota_used_kbytes{accounting="project",component="mdt",id="0",target="fs-MDT0000"} 2276
+lustre_quota_used_kbytes{accounting="project",component="ost",id="0",target="fs-OST0000"} 2356
+lustre_quota_used_kbytes{accounting="project",component="ost",id="0",target="fs-OST0001"} 2356
+lustre_quota_used_kbytes{accounting="user",component="mdt",id="0",target="fs-MDT0000"} 2276
+lustre_quota_used_kbytes{accounting="user",component="ost",id="0",target="fs-OST0000"} 2356
+lustre_quota_used_kbytes{accounting="user",component="ost",id="0",target="fs-OST0001"} 2356
+# HELP lustre_quota_used_inodes The amount of inodes used by quota.
+# TYPE lustre_quota_used_inodes gauge
+lustre_quota_used_inodes{accounting="group",component="mdt",id="0",target="fs-MDT0000"} 305
+lustre_quota_used_inodes{accounting="group",component="ost",id="0",target="fs-OST0000"} 755
+lustre_quota_used_inodes{accounting="group",component="ost",id="0",target="fs-OST0001"} 755
+lustre_quota_used_inodes{accounting="project",component="mdt",id="0",target="fs-MDT0000"} 305
+lustre_quota_used_inodes{accounting="project",component="ost",id="0",target="fs-OST0000"} 755
+lustre_quota_used_inodes{accounting="project",component="ost",id="0",target="fs-OST0001"} 755
+lustre_quota_used_inodes{accounting="user",component="mdt",id="0",target="fs-MDT0000"} 305
+lustre_quota_used_inodes{accounting="user",component="ost",id="0",target="fs-OST0000"} 755
+lustre_quota_used_inodes{accounting="user",component="ost",id="0",target="fs-OST0001"} 755
+# HELP lustre_ldlm_canceld_stats Gives information about LDLM Canceld service.
+# TYPE lustre_ldlm_canceld_stats counter
+lustre_ldlm_canceld_stats{operation="ldlm_cancel"} 20
+lustre_ldlm_canceld_stats{operation="req_active"} 20
+lustre_ldlm_canceld_stats{operation="req_qdepth"} 20
+lustre_ldlm_canceld_stats{operation="req_timeout"} 20
+lustre_ldlm_canceld_stats{operation="req_waittime"} 20
+lustre_ldlm_canceld_stats{operation="reqbuf_avail"} 43
+# HELP lustre_ldlm_cbd_stats Gives information about LDLM Callback service.
+# TYPE lustre_ldlm_cbd_stats counter
+lustre_ldlm_cbd_stats{operation="ldlm_bl_callback"} 2
+lustre_ldlm_cbd_stats{operation="req_active"} 2
+lustre_ldlm_cbd_stats{operation="req_qdepth"} 2
+lustre_ldlm_cbd_stats{operation="req_timeout"} 2
+lustre_ldlm_cbd_stats{operation="req_waittime"} 2
+lustre_ldlm_cbd_stats{operation="reqbuf_avail"} 6
+# HELP lustre_ldlm_canceld_stats_start_time Time (epoch seconds) the LDLM Canceld service stats were last reset.
+# TYPE lustre_ldlm_canceld_stats_start_time gauge
+lustre_ldlm_canceld_stats_start_time{} 1795707553
+# HELP lustre_ldlm_cbd_stats_start_time Time (epoch seconds) the LDLM Callback service stats were last reset.
+# TYPE lustre_ldlm_cbd_stats_start_time gauge
+lustre_ldlm_cbd_stats_start_time{} 1795707553
+# HELP lustre_brw_stats_start_time Unix epoch seconds when the brw_stats counters were last reset.
+# TYPE lustre_brw_stats_start_time gauge
+lustre_brw_stats_start_time{component="mdt",target="fs-MDT0000"} 1795707555
+lustre_brw_stats_start_time{component="mgt",target="MGS"} 1795707553
+lustre_brw_stats_start_time{component="ost",target="fs-OST0000"} 1795707555
+lustre_brw_stats_start_time{component="ost",target="fs-OST0001"} 1795707555
+# HELP lustre_inodes_free The number of inodes (objects) available.
+# TYPE lustre_inodes_free gauge
+lustre_inodes_free{component="mdt",target="fs-MDT0000"} 1130045
+lustre_inodes_free{component="mgt",target="MGS"} 32555
+lustre_inodes_free{component="ost",target="fs-OST0000"} 23811
+lustre_inodes_free{component="ost",target="fs-OST0001"} 23811
+# HELP lustre_inodes_maximum The maximum number of inodes (objects) the filesystem can hold.
+# TYPE lustre_inodes_maximum gauge
+lustre_inodes_maximum{component="mdt",target="fs-MDT0000"} 1130360
+lustre_inodes_maximum{component="mgt",target="MGS"} 32768
+lustre_inodes_maximum{component="ost",target="fs-OST0000"} 24576
+lustre_inodes_maximum{component="ost",target="fs-OST0001"} 24576
+# HELP lustre_available_kilobytes Number of kilobytes readily available in the pool.
+# TYPE lustre_available_kilobytes gauge
+lustre_available_kilobytes{component="mdt",target="fs-MDT0000"} 1344424
+lustre_available_kilobytes{component="mgt",target="MGS"} 463108
+lustre_available_kilobytes{component="ost",target="fs-OST0000"} 1993772
+lustre_available_kilobytes{component="ost",target="fs-OST0001"} 1993772
+# HELP lustre_free_kilobytes Number of kilobytes allocated to the pool.
+# TYPE lustre_free_kilobytes gauge
+lustre_free_kilobytes{component="mdt",target="fs-MDT0000"} 1484120
+lustre_free_kilobytes{component="mgt",target="MGS"} 489320
+lustre_free_kilobytes{component="ost",target="fs-OST0000"} 2041612
+lustre_free_kilobytes{component="ost",target="fs-OST0001"} 2041612
+# HELP lustre_capacity_kilobytes Capacity of the pool in kilobytes.
+# TYPE lustre_capacity_kilobytes gauge
+lustre_capacity_kilobytes{component="mdt",target="fs-MDT0000"} 1486616
+lustre_capacity_kilobytes{component="mgt",target="MGS"} 491092
+lustre_capacity_kilobytes{component="ost",target="fs-OST0000"} 2044004
+lustre_capacity_kilobytes{component="ost",target="fs-OST0001"} 2044004
+# HELP lustre_exports_total Total number of times the pool has been exported.
+# TYPE lustre_exports_total gauge
+lustre_exports_total{component="mdt",target="fs-MDT0000"} 31
+lustre_exports_total{component="mgt",target="MGS"} 8
+lustre_exports_total{component="ost",target="fs-OST0000"} 8
+lustre_exports_total{component="ost",target="fs-OST0001"} 8
+# HELP lustre_exports_dirty_total Total number of exports that have been marked dirty.
+# TYPE lustre_exports_dirty_total gauge
+lustre_exports_dirty_total{component="ost",target="fs-OST0000"} 0
+lustre_exports_dirty_total{component="ost",target="fs-OST0001"} 0
+# HELP lustre_exports_granted_total Total number of exports that have been marked granted.
+# TYPE lustre_exports_granted_total gauge
+lustre_exports_granted_total{component="ost",target="fs-OST0000"} 272832
+lustre_exports_granted_total{component="ost",target="fs-OST0001"} 272832
+# HELP lustre_exports_pending_total Total number of exports that have been marked pending.
+# TYPE lustre_exports_pending_total gauge
+lustre_exports_pending_total{component="ost",target="fs-OST0000"} 0
+lustre_exports_pending_total{component="ost",target="fs-OST0001"} 0
+# HELP lustre_lock_contended_total Number of contended locks.
+# TYPE lustre_lock_contended_total gauge
+lustre_lock_contended_total{component="mdt",target="fs-MDT0000"} 32
+lustre_lock_contended_total{component="ost",target="fs-OST0000"} 32
+lustre_lock_contended_total{component="ost",target="fs-OST0001"} 32
+# HELP lustre_lock_contention_seconds_total Time in seconds during which locks were contended.
+# TYPE lustre_lock_contention_seconds_total gauge
+lustre_lock_contention_seconds_total{component="mdt",target="fs-MDT0000"} 2
+lustre_lock_contention_seconds_total{component="ost",target="fs-OST0000"} 2
+lustre_lock_contention_seconds_total{component="ost",target="fs-OST0001"} 2
+# HELP lustre_connected_clients Number of connected clients.
+# TYPE lustre_connected_clients gauge
+lustre_connected_clients{component="mdt",target="fs-MDT0000"} 0
+# HELP lustre_lock_count_total Number of locks.
+# TYPE lustre_lock_count_total gauge
+lustre_lock_count_total{component="mdt",target="fs-MDT0000"} 0
+lustre_lock_count_total{component="ost",target="fs-OST0000"} 0
+lustre_lock_count_total{component="ost",target="fs-OST0001"} 0
+# HELP lustre_lock_timeout_total Number of lock timeouts.
+# TYPE lustre_lock_timeout_total counter
+lustre_lock_timeout_total{component="mdt",target="fs-MDT0000"} 0
+lustre_lock_timeout_total{component="ost",target="fs-OST0000"} 0
+lustre_lock_timeout_total{component="ost",target="fs-OST0001"} 0
+# HELP recovery_status Gives the recovery status off a target. 0=Complete 1=Inactive 2=Waiting 3=WaitingForClients 4=Recovering 5=Unknown.
+# TYPE recovery_status gauge
+recovery_status{kind="MDT",target="fs-MDT0000"} 0
+recovery_status{kind="OST",target="fs-OST0000"} 0
+recovery_status{kind="OST",target="fs-OST0001"} 0
+# HELP recovery_status_completed_clients Gives the count of clients that complete the recovery on a target.
+# TYPE recovery_status_completed_clients gauge
+recovery_status_completed_clients{kind="MDT",target="fs-MDT0000"} 7
+recovery_status_completed_clients{kind="OST",target="fs-OST0000"} 2
+recovery_status_completed_clients{kind="OST",target="fs-OST0001"} 1
+# HELP recovery_status_duration_seconds Gives the total duration in seconds of the recovery on a target.
+# TYPE recovery_status_duration_seconds gauge
+recovery_status_duration_seconds{kind="MDT",target="fs-MDT0000"} 33
+recovery_status_duration_seconds{kind="OST",target="fs-OST0000"} 16
+recovery_status_duration_seconds{kind="OST",target="fs-OST0001"} 0
+# HELP lustre_oss_ost_stats OSS ost stats.
+# TYPE lustre_oss_ost_stats gauge
+lustre_oss_ost_stats{operation="obd_ping",units="usecs"} 27
+lustre_oss_ost_stats{operation="ost_connect",units="usecs"} 34
+lustre_oss_ost_stats{operation="ost_create",units="usecs"} 32
+lustre_oss_ost_stats{operation="ost_get_info",units="usecs"} 16
+lustre_oss_ost_stats{operation="req_active",units="reqs"} 109
+lustre_oss_ost_stats{operation="req_qdepth",units="reqs"} 109
+lustre_oss_ost_stats{operation="req_timeout",units="secs"} 109
+lustre_oss_ost_stats{operation="req_waittime",units="usecs"} 109
+lustre_oss_ost_stats{operation="reqbuf_avail",units="bufs"} 229
+# HELP lustre_oss_ost_create_stats OSS ost_create stats.
+# TYPE lustre_oss_ost_create_stats gauge
+lustre_oss_ost_create_stats{operation="ost_statfs",units="usecs"} 200336
+lustre_oss_ost_create_stats{operation="req_active",units="reqs"} 200336
+lustre_oss_ost_create_stats{operation="req_qdepth",units="reqs"} 200336
+lustre_oss_ost_create_stats{operation="req_timeout",units="secs"} 200336
+lustre_oss_ost_create_stats{operation="req_waittime",units="usecs"} 200336
+lustre_oss_ost_create_stats{operation="reqbuf_avail",units="bufs"} 408829
+# HELP lustre_changelog_current_index current changelog index.
+# TYPE lustre_changelog_current_index gauge
+lustre_changelog_current_index{target="fs-MDT0000"} 0
+# HELP lustre_osp_active Whether the OSP target is active. Value of 1 means active, 0 means deactivated.
+# TYPE lustre_osp_active gauge
+lustre_osp_active{component="mdt",target="fs-MDT0001-osp-MDT0000"} 1
+lustre_osp_active{component="mdt",target="fs-MDT0002-osp-MDT0000"} 1
+lustre_osp_active{component="mdt",target="fs-MDT0003-osp-MDT0000"} 1
+lustre_osp_active{component="mdt",target="fs-MDT0004-osp-MDT0000"} 1
+lustre_osp_active{component="mdt",target="fs-MDT0005-osp-MDT0000"} 1
+lustre_osp_active{component="mdt",target="fs-MDT0006-osp-MDT0000"} 1
+lustre_osp_active{component="mdt",target="fs-MDT0007-osp-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST0000-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST0001-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST0002-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST0003-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST0004-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST0005-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST0006-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST0007-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST0008-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST0009-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST000a-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST000b-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST000c-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST000d-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST000e-osc-MDT0000"} 1
+lustre_osp_active{component="ost",target="fs-OST000f-osc-MDT0000"} 1
+# HELP lustre_osp_max_create_count Maximum object creation count for the OSP target (0 means disabled).
+# TYPE lustre_osp_max_create_count gauge
+lustre_osp_max_create_count{component="ost",target="fs-OST0000-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST0001-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST0002-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST0003-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST0004-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST0005-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST0006-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST0007-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST0008-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST0009-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST000a-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST000b-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST000c-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST000d-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST000e-osc-MDT0000"} 20000
+lustre_osp_max_create_count{component="ost",target="fs-OST000f-osc-MDT0000"} 20000
+# HELP lustre_osc_state Lustre OSC connection state.
+# TYPE lustre_osc_state gauge
+lustre_osc_state{controller="fs-OST0000-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST0001-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST0002-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST0003-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST0004-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST0005-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST0006-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST0007-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST0008-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST0009-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST000a-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST000b-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST000c-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST000d-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST000e-osc-MDT0000",current_state="FULL"} 1
+lustre_osc_state{controller="fs-OST000f-osc-MDT0000",current_state="FULL"} 1
+# HELP lustre_stats_total Number of operations the filesystem has performed.
+# TYPE lustre_stats_total counter
+lustre_stats_total{component="mdt",operation="statfs",target="fs-MDT0000"} 87640
+# HELP lustre_stats_start_time Unix epoch seconds when lustre_stats was last reset.
+# TYPE lustre_stats_start_time gauge
+lustre_stats_start_time{component="mdt",target="default"} 1795707416
+lustre_stats_start_time{component="mdt",target="fs-MDT0000"} 1795707557
+lustre_stats_start_time{component="mgt",target="MGS"} 1795707553
+lustre_stats_start_time{component="ost",target="default"} 1795707457
+lustre_stats_start_time{component="ost",target="fs-OST0000"} 1795707556
+lustre_stats_start_time{component="ost",target="fs-OST0001"} 1795707556
+# HELP lustre_stats_time_min Minimum time taken for an operation in microseconds.
+# TYPE lustre_stats_time_min gauge
+lustre_stats_time_min{component="mdt",operation="statfs",target="fs-MDT0000"} 0
+# HELP lustre_stats_time_max Maximum time taken for an operation in microseconds.
+# TYPE lustre_stats_time_max gauge
+lustre_stats_time_max{component="mdt",operation="statfs",target="fs-MDT0000"} 63
+# HELP lustre_stats_time_total Total time taken for an operation in microseconds.
+# TYPE lustre_stats_time_total gauge
+lustre_stats_time_total{component="mdt",operation="statfs",target="fs-MDT0000"} 369269
+# HELP lustre_client_export_stats Number of operations the target has performed per export.
+# TYPE lustre_client_export_stats counter
+lustre_client_export_stats{component="mdt",name="statfs",nid="fd00:73:20::12@tcp",target="fs-MDT0000",units="usecs"} 12520
+lustre_client_export_stats{component="mdt",name="statfs",nid="fd00:73:20::13@tcp",target="fs-MDT0000",units="usecs"} 12520
+lustre_client_export_stats{component="mdt",name="statfs",nid="fd00:73:20::14@tcp",target="fs-MDT0000",units="usecs"} 12520
+lustre_client_export_stats{component="mdt",name="statfs",nid="fd00:73:20::15@tcp",target="fs-MDT0000",units="usecs"} 12520
+lustre_client_export_stats{component="mdt",name="statfs",nid="fd00:73:20::16@tcp",target="fs-MDT0000",units="usecs"} 12520
+lustre_client_export_stats{component="mdt",name="statfs",nid="fd00:73:20::17@tcp",target="fs-MDT0000",units="usecs"} 12520
+lustre_client_export_stats{component="mdt",name="statfs",nid="fd00:73:20::18@tcp",target="fs-MDT0000",units="usecs"} 12520
+lustre_client_export_stats{component="ost",name="create",nid="0@lo",target="fs-OST0000",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="0@lo",target="fs-OST0001",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::12@tcp",target="fs-OST0000",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::12@tcp",target="fs-OST0001",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::13@tcp",target="fs-OST0000",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::13@tcp",target="fs-OST0001",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::14@tcp",target="fs-OST0000",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::14@tcp",target="fs-OST0001",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::15@tcp",target="fs-OST0000",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::15@tcp",target="fs-OST0001",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::16@tcp",target="fs-OST0000",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::16@tcp",target="fs-OST0001",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::17@tcp",target="fs-OST0000",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::17@tcp",target="fs-OST0001",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::18@tcp",target="fs-OST0000",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="create",nid="fd00:73:20::18@tcp",target="fs-OST0001",units="usecs"} 2
+lustre_client_export_stats{component="ost",name="get_info",nid="0@lo",target="fs-OST0000",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="0@lo",target="fs-OST0001",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::12@tcp",target="fs-OST0000",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::12@tcp",target="fs-OST0001",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::13@tcp",target="fs-OST0000",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::13@tcp",target="fs-OST0001",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::14@tcp",target="fs-OST0000",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::14@tcp",target="fs-OST0001",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::15@tcp",target="fs-OST0000",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::15@tcp",target="fs-OST0001",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::16@tcp",target="fs-OST0000",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::16@tcp",target="fs-OST0001",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::17@tcp",target="fs-OST0000",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::17@tcp",target="fs-OST0001",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::18@tcp",target="fs-OST0000",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="get_info",nid="fd00:73:20::18@tcp",target="fs-OST0001",units="usecs"} 1
+lustre_client_export_stats{component="ost",name="statfs",nid="0@lo",target="fs-OST0000",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="0@lo",target="fs-OST0001",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::12@tcp",target="fs-OST0000",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::12@tcp",target="fs-OST0001",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::13@tcp",target="fs-OST0000",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::13@tcp",target="fs-OST0001",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::14@tcp",target="fs-OST0000",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::14@tcp",target="fs-OST0001",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::15@tcp",target="fs-OST0000",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::15@tcp",target="fs-OST0001",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::16@tcp",target="fs-OST0000",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::16@tcp",target="fs-OST0001",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::17@tcp",target="fs-OST0000",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::17@tcp",target="fs-OST0001",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::18@tcp",target="fs-OST0000",units="usecs"} 12521
+lustre_client_export_stats{component="ost",name="statfs",nid="fd00:73:20::18@tcp",target="fs-OST0001",units="usecs"} 12521
+# HELP lustre_client_export_milliseconds_total Accumulated latency per operations the target has performed per export.
+# TYPE lustre_client_export_milliseconds_total counter
+lustre_client_export_milliseconds_total{component="mdt",name="statfs",nid="fd00:73:20::12@tcp",target="fs-MDT0000",units="usecs"} 42315
+lustre_client_export_milliseconds_total{component="mdt",name="statfs",nid="fd00:73:20::13@tcp",target="fs-MDT0000",units="usecs"} 50040
+lustre_client_export_milliseconds_total{component="mdt",name="statfs",nid="fd00:73:20::14@tcp",target="fs-MDT0000",units="usecs"} 29639
+lustre_client_export_milliseconds_total{component="mdt",name="statfs",nid="fd00:73:20::15@tcp",target="fs-MDT0000",units="usecs"} 37103
+lustre_client_export_milliseconds_total{component="mdt",name="statfs",nid="fd00:73:20::16@tcp",target="fs-MDT0000",units="usecs"} 42293
+lustre_client_export_milliseconds_total{component="mdt",name="statfs",nid="fd00:73:20::17@tcp",target="fs-MDT0000",units="usecs"} 55072
+lustre_client_export_milliseconds_total{component="mdt",name="statfs",nid="fd00:73:20::18@tcp",target="fs-MDT0000",units="usecs"} 112807
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="0@lo",target="fs-OST0000",units="usecs"} 4374
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="0@lo",target="fs-OST0001",units="usecs"} 18992
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::12@tcp",target="fs-OST0000",units="usecs"} 431
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::12@tcp",target="fs-OST0001",units="usecs"} 3400
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::13@tcp",target="fs-OST0000",units="usecs"} 387
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::13@tcp",target="fs-OST0001",units="usecs"} 8642
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::14@tcp",target="fs-OST0000",units="usecs"} 43958
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::14@tcp",target="fs-OST0001",units="usecs"} 45889
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::15@tcp",target="fs-OST0000",units="usecs"} 346
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::15@tcp",target="fs-OST0001",units="usecs"} 5127
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::16@tcp",target="fs-OST0000",units="usecs"} 43845
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::16@tcp",target="fs-OST0001",units="usecs"} 475
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::17@tcp",target="fs-OST0000",units="usecs"} 344
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::17@tcp",target="fs-OST0001",units="usecs"} 320
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::18@tcp",target="fs-OST0000",units="usecs"} 6230
+lustre_client_export_milliseconds_total{component="ost",name="create",nid="fd00:73:20::18@tcp",target="fs-OST0001",units="usecs"} 2151
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="0@lo",target="fs-OST0000",units="usecs"} 3046
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="0@lo",target="fs-OST0001",units="usecs"} 1495
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::12@tcp",target="fs-OST0000",units="usecs"} 6950
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::12@tcp",target="fs-OST0001",units="usecs"} 11010
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::13@tcp",target="fs-OST0000",units="usecs"} 1229
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::13@tcp",target="fs-OST0001",units="usecs"} 1559
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::14@tcp",target="fs-OST0000",units="usecs"} 1696
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::14@tcp",target="fs-OST0001",units="usecs"} 1872
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::15@tcp",target="fs-OST0000",units="usecs"} 3064
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::15@tcp",target="fs-OST0001",units="usecs"} 7053
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::16@tcp",target="fs-OST0000",units="usecs"} 3472
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::16@tcp",target="fs-OST0001",units="usecs"} 1850
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::17@tcp",target="fs-OST0000",units="usecs"} 820
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::17@tcp",target="fs-OST0001",units="usecs"} 11619
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::18@tcp",target="fs-OST0000",units="usecs"} 4200
+lustre_client_export_milliseconds_total{component="ost",name="get_info",nid="fd00:73:20::18@tcp",target="fs-OST0001",units="usecs"} 11933
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="0@lo",target="fs-OST0000",units="usecs"} 15410
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="0@lo",target="fs-OST0001",units="usecs"} 15129
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::12@tcp",target="fs-OST0000",units="usecs"} 15661
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::12@tcp",target="fs-OST0001",units="usecs"} 15680
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::13@tcp",target="fs-OST0000",units="usecs"} 19897
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::13@tcp",target="fs-OST0001",units="usecs"} 20318
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::14@tcp",target="fs-OST0000",units="usecs"} 12004
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::14@tcp",target="fs-OST0001",units="usecs"} 11352
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::15@tcp",target="fs-OST0000",units="usecs"} 15270
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::15@tcp",target="fs-OST0001",units="usecs"} 14951
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::16@tcp",target="fs-OST0000",units="usecs"} 17385
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::16@tcp",target="fs-OST0001",units="usecs"} 16934
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::17@tcp",target="fs-OST0000",units="usecs"} 22045
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::17@tcp",target="fs-OST0001",units="usecs"} 34911
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::18@tcp",target="fs-OST0000",units="usecs"} 43657
+lustre_client_export_milliseconds_total{component="ost",name="statfs",nid="fd00:73:20::18@tcp",target="fs-OST0001",units="usecs"} 23073
+# HELP lustre_mds_mdt_stats MDS mdt stats.
+# TYPE lustre_mds_mdt_stats gauge
+lustre_mds_mdt_stats{operation="mds_connect",units="usecs"} 33
+lustre_mds_mdt_stats{operation="obd_ping",units="usecs"} 66174
+lustre_mds_mdt_stats{operation="req_active",units="reqs"} 66207
+lustre_mds_mdt_stats{operation="req_qdepth",units="reqs"} 66207
+lustre_mds_mdt_stats{operation="req_timeout",units="secs"} 66207
+lustre_mds_mdt_stats{operation="req_waittime",units="usecs"} 66207
+lustre_mds_mdt_stats{operation="reqbuf_avail",units="bufs"} 141268
+# HELP lustre_mds_mdt_fld_stats MDS mdt_fld stats.
+# TYPE lustre_mds_mdt_fld_stats gauge
+lustre_mds_mdt_fld_stats{operation="fld_query",units="usecs"} 168
+lustre_mds_mdt_fld_stats{operation="req_active",units="reqs"} 168
+lustre_mds_mdt_fld_stats{operation="req_qdepth",units="reqs"} 168
+lustre_mds_mdt_fld_stats{operation="req_timeout",units="secs"} 168
+lustre_mds_mdt_fld_stats{operation="req_waittime",units="usecs"} 168
+lustre_mds_mdt_fld_stats{operation="reqbuf_avail",units="bufs"} 341
+# HELP lustre_mds_mdt_out_stats MDS mdt_out stats.
+# TYPE lustre_mds_mdt_out_stats gauge
+lustre_mds_mdt_out_stats{operation="mds_statfs",units="usecs"} 40704
+lustre_mds_mdt_out_stats{operation="req_active",units="reqs"} 40704
+lustre_mds_mdt_out_stats{operation="req_qdepth",units="reqs"} 40704
+lustre_mds_mdt_out_stats{operation="req_timeout",units="secs"} 40704
+lustre_mds_mdt_out_stats{operation="req_waittime",units="usecs"} 40704
+lustre_mds_mdt_out_stats{operation="reqbuf_avail",units="bufs"} 81684
+# EOF
