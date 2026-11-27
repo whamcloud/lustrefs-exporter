@@ -19,7 +19,7 @@ unwrap_used = "warn"
 [workspace.dependencies]
 axum = "0.8"
 clap = "4"
-combine = "=4.6.7"
+combine = "4.6.7"
 commandeer-test = "0.1.1"
 const_format = "0.2"
 criterion = "0.7"

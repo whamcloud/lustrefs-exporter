@@ -6,7 +6,6 @@ mod common;
 
 use commandeer_test::commandeer;
 use common::load_test_concurrent;
-use core::f64;
 use criterion::{Criterion, criterion_group, criterion_main};
 use std::time::Duration;
 use sysinfo::{Pid, ProcessExt, System, SystemExt};

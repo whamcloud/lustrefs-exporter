@@ -16,7 +16,7 @@ use combine::{
     stream::Stream,
     token,
 };
-use std::{collections::BTreeMap, ops::Add};
+use std::collections::BTreeMap;
 
 pub(crate) const EXPORTS: &str = "exports";
 
@@ -61,7 +61,7 @@ where
         choice((
             newline()
                 .with(sep_end_by(attempt(is_client()), newline()))
-                .map(|xs: Vec<_>| xs.into_iter().fold(0, Add::add)),
+                .map(|xs: Vec<_>| xs.into_iter().sum::<u64>()),
             attempt(is_client()).skip(newline()),
         )),
     )
