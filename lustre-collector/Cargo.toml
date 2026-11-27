@@ -39,3 +39,6 @@ name = "combine_performance"
 [[bench]]
 harness = false
 name = "combine_memory"
+
+[lints]
+workspace = true
