@@ -1,0 +1,945 @@
+memused=252360147
+memused_max=255690931
+lnet_memused=68502114
+health_check=healthy
+mdt.fs-MDT0000.exports.0@lo.uuid=
+fs-MDT0000-lwp-OST0000_UUID
+fs-MDT0000-lwp-MDT0000_UUID
+fs-MDT0000-lwp-OST0001_UUID
+mdt.fs-MDT0000.exports.fd00:73:20::12@tcp.uuid=
+fs-MDT0000-lwp-MDT0001_UUID
+fs-MDT0001-mdtlov_UUID
+fs-MDT0000-lwp-OST0002_UUID
+fs-MDT0000-lwp-OST0003_UUID
+mdt.fs-MDT0000.exports.fd00:73:20::13@tcp.uuid=
+fs-MDT0002-mdtlov_UUID
+fs-MDT0000-lwp-MDT0002_UUID
+fs-MDT0000-lwp-OST0005_UUID
+fs-MDT0000-lwp-OST0004_UUID
+mdt.fs-MDT0000.exports.fd00:73:20::14@tcp.uuid=
+fs-MDT0000-lwp-OST0006_UUID
+fs-MDT0000-lwp-OST0007_UUID
+fs-MDT0000-lwp-MDT0003_UUID
+fs-MDT0003-mdtlov_UUID
+mdt.fs-MDT0000.exports.fd00:73:20::15@tcp.uuid=
+fs-MDT0004-mdtlov_UUID
+fs-MDT0000-lwp-MDT0004_UUID
+fs-MDT0000-lwp-OST0009_UUID
+fs-MDT0000-lwp-OST0008_UUID
+mdt.fs-MDT0000.exports.fd00:73:20::16@tcp.uuid=
+fs-MDT0005-mdtlov_UUID
+fs-MDT0000-lwp-MDT0005_UUID
+fs-MDT0000-lwp-OST000a_UUID
+fs-MDT0000-lwp-OST000b_UUID
+mdt.fs-MDT0000.exports.fd00:73:20::17@tcp.uuid=
+fs-MDT0006-mdtlov_UUID
+fs-MDT0000-lwp-MDT0006_UUID
+fs-MDT0000-lwp-OST000d_UUID
+fs-MDT0000-lwp-OST000c_UUID
+mdt.fs-MDT0000.exports.fd00:73:20::18@tcp.uuid=
+fs-MDT0000-lwp-MDT0007_UUID
+fs-MDT0007-mdtlov_UUID
+fs-MDT0000-lwp-OST000e_UUID
+fs-MDT0000-lwp-OST000f_UUID
+osc.fs-OST0000-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, FULL ]
+osc.fs-OST0001-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, FULL ]
+osc.fs-OST0002-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, FULL ]
+osc.fs-OST0003-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, FULL ]
+osc.fs-OST0004-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, FULL ]
+osc.fs-OST0005-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, FULL ]
+osc.fs-OST0006-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, FULL ]
+osc.fs-OST0007-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707557, CONNECTING ]
+ - [ 1795707557, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, FULL ]
+osc.fs-OST0008-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, DISCONN ]
+ - [ 1795707578, CONNECTING ]
+ - [ 1795707578, FULL ]
+osc.fs-OST0009-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, DISCONN ]
+ - [ 1795707578, CONNECTING ]
+ - [ 1795707578, FULL ]
+osc.fs-OST000a-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, DISCONN ]
+ - [ 1795707578, CONNECTING ]
+ - [ 1795707578, FULL ]
+osc.fs-OST000b-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, DISCONN ]
+ - [ 1795707578, CONNECTING ]
+ - [ 1795707578, FULL ]
+osc.fs-OST000c-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, DISCONN ]
+ - [ 1795707578, CONNECTING ]
+ - [ 1795707578, DISCONN ]
+ - [ 1795707582, CONNECTING ]
+ - [ 1795707582, FULL ]
+osc.fs-OST000d-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, DISCONN ]
+ - [ 1795707578, CONNECTING ]
+ - [ 1795707578, DISCONN ]
+ - [ 1795707582, CONNECTING ]
+ - [ 1795707582, FULL ]
+osc.fs-OST000e-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707562, CONNECTING ]
+ - [ 1795707562, DISCONN ]
+ - [ 1795707562, CONNECTING ]
+ - [ 1795707562, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, FULL ]
+osc.fs-OST000f-osc-MDT0000.state=
+current_state: FULL
+state_history:
+ - [ 1795707562, CONNECTING ]
+ - [ 1795707562, DISCONN ]
+ - [ 1795707562, CONNECTING ]
+ - [ 1795707562, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707567, CONNECTING ]
+ - [ 1795707567, DISCONN ]
+ - [ 1795707572, CONNECTING ]
+ - [ 1795707572, DISCONN ]
+ - [ 1795707577, CONNECTING ]
+ - [ 1795707577, FULL ]
+osd-ldiskfs.MGS.stats=
+snapshot_time             1795771698.975758761 secs.nsecs
+start_time                1795707553.260734309 secs.nsecs
+elapsed_time              64145.715024452 secs.nsecs
+osd-ldiskfs.fs-MDT0000.stats=
+snapshot_time             1795771698.975772358 secs.nsecs
+start_time                1795707555.496655403 secs.nsecs
+elapsed_time              64143.479116955 secs.nsecs
+osd-ldiskfs.fs-OST0000.stats=
+snapshot_time             1795771698.975786696 secs.nsecs
+start_time                1795707555.464865233 secs.nsecs
+elapsed_time              64143.510921463 secs.nsecs
+osd-ldiskfs.fs-OST0001.stats=
+snapshot_time             1795771698.975796344 secs.nsecs
+start_time                1795707555.460296066 secs.nsecs
+elapsed_time              64143.515500278 secs.nsecs
+osd-ldiskfs.MGS.filesfree=32555
+osd-ldiskfs.fs-MDT0000.filesfree=1130045
+osd-ldiskfs.fs-OST0000.filesfree=23811
+osd-ldiskfs.fs-OST0001.filesfree=23811
+osd-ldiskfs.MGS.filestotal=32768
+osd-ldiskfs.fs-MDT0000.filestotal=1130360
+osd-ldiskfs.fs-OST0000.filestotal=24576
+osd-ldiskfs.fs-OST0001.filestotal=24576
+osd-ldiskfs.MGS.fstype=ldiskfs
+osd-ldiskfs.fs-MDT0000.fstype=ldiskfs
+osd-ldiskfs.fs-OST0000.fstype=ldiskfs
+osd-ldiskfs.fs-OST0001.fstype=ldiskfs
+osd-ldiskfs.MGS.kbytesavail=463108
+osd-ldiskfs.fs-MDT0000.kbytesavail=1344424
+osd-ldiskfs.fs-OST0000.kbytesavail=1993772
+osd-ldiskfs.fs-OST0001.kbytesavail=1993772
+osd-ldiskfs.MGS.kbytesfree=489320
+osd-ldiskfs.fs-MDT0000.kbytesfree=1484120
+osd-ldiskfs.fs-OST0000.kbytesfree=2041612
+osd-ldiskfs.fs-OST0001.kbytesfree=2041612
+osd-ldiskfs.MGS.kbytestotal=491092
+osd-ldiskfs.fs-MDT0000.kbytestotal=1486616
+osd-ldiskfs.fs-OST0000.kbytestotal=2044004
+osd-ldiskfs.fs-OST0001.kbytestotal=2044004
+osd-ldiskfs.MGS.brw_stats=
+snapshot_time:            1795771698.976715544 secs.nsecs
+start_time:               1795707553.244205437 secs.nsecs
+elapsed_time:             64145.732510107 secs.nsecs
+
+                           read      |     write
+pages per bulk r/w     rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+discontiguous pages    rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+discontiguous blocks   rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+disk fragmented I/Os   ios   % cum % |  ios         % cum %
+
+                           read      |     write
+disk I/Os in flight    ios   % cum % |  ios         % cum %
+
+                           read      |     write
+I/O time (1/1000s)     ios   % cum % |  ios         % cum %
+
+                           read      |     write
+disk I/O size          ios   % cum % |  ios         % cum %
+
+                           read      |     write
+block maps msec        maps  % cum % |  maps        % cum %
+osd-ldiskfs.fs-MDT0000.brw_stats=
+snapshot_time:            1795771698.976811278 secs.nsecs
+start_time:               1795707555.444655585 secs.nsecs
+elapsed_time:             64143.532155693 secs.nsecs
+
+                           read      |     write
+pages per bulk r/w     rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+discontiguous pages    rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+discontiguous blocks   rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+disk fragmented I/Os   ios   % cum % |  ios         % cum %
+
+                           read      |     write
+disk I/Os in flight    ios   % cum % |  ios         % cum %
+
+                           read      |     write
+I/O time (1/1000s)     ios   % cum % |  ios         % cum %
+
+                           read      |     write
+disk I/O size          ios   % cum % |  ios         % cum %
+
+                           read      |     write
+block maps msec        maps  % cum % |  maps        % cum %
+osd-ldiskfs.fs-OST0000.brw_stats=
+snapshot_time:            1795771698.976890063 secs.nsecs
+start_time:               1795707555.429582382 secs.nsecs
+elapsed_time:             64143.547307681 secs.nsecs
+
+                           read      |     write
+pages per bulk r/w     rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+discontiguous pages    rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+discontiguous blocks   rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+disk fragmented I/Os   ios   % cum % |  ios         % cum %
+
+                           read      |     write
+disk I/Os in flight    ios   % cum % |  ios         % cum %
+
+                           read      |     write
+I/O time (1/1000s)     ios   % cum % |  ios         % cum %
+
+                           read      |     write
+disk I/O size          ios   % cum % |  ios         % cum %
+
+                           read      |     write
+block maps msec        maps  % cum % |  maps        % cum %
+osd-ldiskfs.fs-OST0001.brw_stats=
+snapshot_time:            1795771698.976957096 secs.nsecs
+start_time:               1795707555.424538208 secs.nsecs
+elapsed_time:             64143.552418888 secs.nsecs
+
+                           read      |     write
+pages per bulk r/w     rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+discontiguous pages    rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+discontiguous blocks   rpcs  % cum % |  rpcs        % cum %
+
+                           read      |     write
+disk fragmented I/Os   ios   % cum % |  ios         % cum %
+
+                           read      |     write
+disk I/Os in flight    ios   % cum % |  ios         % cum %
+
+                           read      |     write
+I/O time (1/1000s)     ios   % cum % |  ios         % cum %
+
+                           read      |     write
+disk I/O size          ios   % cum % |  ios         % cum %
+
+                           read      |     write
+block maps msec        maps  % cum % |  maps        % cum %
+osd-ldiskfs.MGS.io_latency_stats=
+io_latency_by_size:
+snapshot_time:  1795771698.977145565
+start_time:     1795707553.244412172
+elapsed_time:   64145.732733393
+osd-ldiskfs.fs-MDT0000.io_latency_stats=
+io_latency_by_size:
+snapshot_time:  1795771698.977281478
+start_time:     1795707555.444850759
+elapsed_time:   64143.532430719
+osd-ldiskfs.fs-OST0000.io_latency_stats=
+io_latency_by_size:
+snapshot_time:  1795771698.977380865
+start_time:     1795707555.429741810
+elapsed_time:   64143.547639055
+osd-ldiskfs.fs-OST0001.io_latency_stats=
+io_latency_by_size:
+snapshot_time:  1795771698.977471600
+start_time:     1795707555.424804771
+elapsed_time:   64143.552666829
+osd-ldiskfs.fs-MDT0000.quota_slave.acct_group=
+grp_accounting:
+- id:      0
+  usage:   { inodes:          305, kbytes:         2276 }
+osd-ldiskfs.fs-OST0000.quota_slave.acct_group=
+grp_accounting:
+- id:      0
+  usage:   { inodes:          755, kbytes:         2356 }
+osd-ldiskfs.fs-OST0001.quota_slave.acct_group=
+grp_accounting:
+- id:      0
+  usage:   { inodes:          755, kbytes:         2356 }
+osd-ldiskfs.fs-MDT0000.quota_slave.acct_user=
+usr_accounting:
+- id:      0
+  usage:   { inodes:          305, kbytes:         2276 }
+osd-ldiskfs.fs-OST0000.quota_slave.acct_user=
+usr_accounting:
+- id:      0
+  usage:   { inodes:          755, kbytes:         2356 }
+osd-ldiskfs.fs-OST0001.quota_slave.acct_user=
+usr_accounting:
+- id:      0
+  usage:   { inodes:          755, kbytes:         2356 }
+osd-ldiskfs.fs-MDT0000.quota_slave.acct_project=
+prj_accounting:
+- id:      0
+  usage:   { inodes:          305, kbytes:         2276 }
+osd-ldiskfs.fs-OST0000.quota_slave.acct_project=
+prj_accounting:
+- id:      0
+  usage:   { inodes:          755, kbytes:         2356 }
+osd-ldiskfs.fs-OST0001.quota_slave.acct_project=
+prj_accounting:
+- id:      0
+  usage:   { inodes:          755, kbytes:         2356 }
+osp.fs-MDT0001-osp-MDT0000.active=1
+osp.fs-MDT0002-osp-MDT0000.active=1
+osp.fs-MDT0003-osp-MDT0000.active=1
+osp.fs-MDT0004-osp-MDT0000.active=1
+osp.fs-MDT0005-osp-MDT0000.active=1
+osp.fs-MDT0006-osp-MDT0000.active=1
+osp.fs-MDT0007-osp-MDT0000.active=1
+osp.fs-OST0000-osc-MDT0000.active=1
+osp.fs-OST0001-osc-MDT0000.active=1
+osp.fs-OST0002-osc-MDT0000.active=1
+osp.fs-OST0003-osc-MDT0000.active=1
+osp.fs-OST0004-osc-MDT0000.active=1
+osp.fs-OST0005-osc-MDT0000.active=1
+osp.fs-OST0006-osc-MDT0000.active=1
+osp.fs-OST0007-osc-MDT0000.active=1
+osp.fs-OST0008-osc-MDT0000.active=1
+osp.fs-OST0009-osc-MDT0000.active=1
+osp.fs-OST000a-osc-MDT0000.active=1
+osp.fs-OST000b-osc-MDT0000.active=1
+osp.fs-OST000c-osc-MDT0000.active=1
+osp.fs-OST000d-osc-MDT0000.active=1
+osp.fs-OST000e-osc-MDT0000.active=1
+osp.fs-OST000f-osc-MDT0000.active=1
+osp.fs-OST0000-osc-MDT0000.max_create_count=20000
+osp.fs-OST0001-osc-MDT0000.max_create_count=20000
+osp.fs-OST0002-osc-MDT0000.max_create_count=20000
+osp.fs-OST0003-osc-MDT0000.max_create_count=20000
+osp.fs-OST0004-osc-MDT0000.max_create_count=20000
+osp.fs-OST0005-osc-MDT0000.max_create_count=20000
+osp.fs-OST0006-osc-MDT0000.max_create_count=20000
+osp.fs-OST0007-osc-MDT0000.max_create_count=20000
+osp.fs-OST0008-osc-MDT0000.max_create_count=20000
+osp.fs-OST0009-osc-MDT0000.max_create_count=20000
+osp.fs-OST000a-osc-MDT0000.max_create_count=20000
+osp.fs-OST000b-osc-MDT0000.max_create_count=20000
+osp.fs-OST000c-osc-MDT0000.max_create_count=20000
+osp.fs-OST000d-osc-MDT0000.max_create_count=20000
+osp.fs-OST000e-osc-MDT0000.max_create_count=20000
+osp.fs-OST000f-osc-MDT0000.max_create_count=20000
+mgs.MGS.mgs.stats=
+snapshot_time             1795771698.978826168 secs.nsecs
+start_time                1795707553.264582433 secs.nsecs
+elapsed_time              64145.714243735 secs.nsecs
+req_waittime              22687 samples [usecs] 7 1945 1251128 151555826
+req_qdepth                22687 samples [reqs] 0 0 0 0
+req_active                22687 samples [reqs] 1 3 22753 22893
+req_timeout               22687 samples [secs] 5 10 113440 567250
+reqbuf_avail              47320 samples [bufs] 61 64 2982768 188017628
+ldlm_plain_enqueue        124 samples [reqs] 1 1 124 124
+mgs_connect               8 samples [usecs] 44 88 567 42041
+mgs_target_reg            44 samples [usecs] 130 96292 418792 19672151324
+mgs_config_read           27 samples [usecs] 36 12549 21820 166568832
+obd_ping                  22056 samples [usecs] 3 1942 438671 38844785
+llog_origin_handle_open   100 samples [usecs] 12 105 3357 146237
+llog_origin_handle_next_block 256 samples [usecs] 14 21498 164093 1795641989
+llog_origin_handle_read_header 72 samples [usecs] 10 79187 162149 7513960703
+mgs.MGS.mgs.threads_max=32
+mgs.MGS.mgs.threads_min=3
+mgs.MGS.mgs.threads_started=4
+mgs.MGS.num_exports=8
+obdfilter.fs-OST0000.stats=
+snapshot_time             1795771698.979129017 secs.nsecs
+start_time                1795707556.563688860 secs.nsecs
+elapsed_time              64142.415440157 secs.nsecs
+create                    16 samples [usecs] 2 43955 99915 3903240067
+statfs                    100168 samples [usecs] 0 129 161329 538123
+get_info                  8 samples [usecs] 820 6950 24477 101722753
+obdfilter.fs-OST0001.stats=
+snapshot_time             1795771698.979155171 secs.nsecs
+start_time                1795707556.386601253 secs.nsecs
+elapsed_time              64142.592553918 secs.nsecs
+create                    16 samples [usecs] 1 45888 84996 2500420602
+statfs                    100168 samples [usecs] 0 113 152348 477818
+get_info                  8 samples [usecs] 1495 11933 48391 459954949
+obdfilter.fs-OST0000.num_exports=8
+obdfilter.fs-OST0001.num_exports=8
+obdfilter.fs-OST0000.tot_dirty=0
+obdfilter.fs-OST0001.tot_dirty=0
+obdfilter.fs-OST0000.tot_granted=272832
+obdfilter.fs-OST0001.tot_granted=272832
+obdfilter.fs-OST0000.tot_pending=0
+obdfilter.fs-OST0001.tot_pending=0
+obdfilter.fs-OST0000.exports.0@lo.stats=
+snapshot_time             1795771698.979553011 secs.nsecs
+start_time                1795707577.876779323 secs.nsecs
+elapsed_time              64121.102773688 secs.nsecs
+create                    2 samples [usecs] 1997 2377 4374 9638138
+statfs                    12521 samples [usecs] 0 129 15410 81048
+get_info                  1 samples [usecs] 3046 3046 3046 9278116
+obdfilter.fs-OST0000.exports.fd00:73:20::12@tcp.stats=
+snapshot_time             1795771698.979569337 secs.nsecs
+start_time                1795707573.839969724 secs.nsecs
+elapsed_time              64125.139599613 secs.nsecs
+create                    2 samples [usecs] 3 428 431 183193
+statfs                    12521 samples [usecs] 0 26 15661 28293
+get_info                  1 samples [usecs] 6950 6950 6950 48302500
+obdfilter.fs-OST0000.exports.fd00:73:20::13@tcp.stats=
+snapshot_time             1795771698.979581727 secs.nsecs
+start_time                1795707582.117513515 secs.nsecs
+elapsed_time              64116.862068212 secs.nsecs
+create                    2 samples [usecs] 3 384 387 147465
+statfs                    12521 samples [usecs] 0 34 19897 66811
+get_info                  1 samples [usecs] 1229 1229 1229 1510441
+obdfilter.fs-OST0000.exports.fd00:73:20::14@tcp.stats=
+snapshot_time             1795771698.979598641 secs.nsecs
+start_time                1795707565.790084466 secs.nsecs
+elapsed_time              64133.189514175 secs.nsecs
+create                    2 samples [usecs] 3 43955 43958 1932042034
+statfs                    12521 samples [usecs] 0 21 12004 16406
+get_info                  1 samples [usecs] 1696 1696 1696 2876416
+obdfilter.fs-OST0000.exports.fd00:73:20::15@tcp.stats=
+snapshot_time             1795771698.979610785 secs.nsecs
+start_time                1795707573.149149893 secs.nsecs
+elapsed_time              64125.830460892 secs.nsecs
+create                    2 samples [usecs] 5 341 346 116306
+statfs                    12521 samples [usecs] 0 24 15270 35006
+get_info                  1 samples [usecs] 3064 3064 3064 9388096
+obdfilter.fs-OST0000.exports.fd00:73:20::16@tcp.stats=
+snapshot_time             1795771698.979622354 secs.nsecs
+start_time                1795707573.109353883 secs.nsecs
+elapsed_time              64125.870268471 secs.nsecs
+create                    2 samples [usecs] 2 43843 43845 1922208653
+statfs                    12521 samples [usecs] 0 22 17385 38135
+get_info                  1 samples [usecs] 3472 3472 3472 12054784
+obdfilter.fs-OST0000.exports.fd00:73:20::17@tcp.stats=
+snapshot_time             1795771698.979634081 secs.nsecs
+start_time                1795707573.398927954 secs.nsecs
+elapsed_time              64125.580706127 secs.nsecs
+create                    2 samples [usecs] 3 341 344 116290
+statfs                    12521 samples [usecs] 0 38 22045 63893
+get_info                  1 samples [usecs] 820 820 820 672400
+obdfilter.fs-OST0000.exports.fd00:73:20::18@tcp.stats=
+snapshot_time             1795771698.979645868 secs.nsecs
+start_time                1795707579.831749409 secs.nsecs
+elapsed_time              64119.147896459 secs.nsecs
+create                    2 samples [usecs] 2 6228 6230 38787988
+statfs                    12521 samples [usecs] 1 57 43657 208531
+get_info                  1 samples [usecs] 4200 4200 4200 17640000
+obdfilter.fs-OST0001.exports.0@lo.stats=
+snapshot_time             1795771698.979658041 secs.nsecs
+start_time                1795707557.324674878 secs.nsecs
+elapsed_time              64141.654983163 secs.nsecs
+create                    2 samples [usecs] 2533 16459 18992 277314770
+statfs                    12521 samples [usecs] 0 113 15129 68537
+get_info                  1 samples [usecs] 1495 1495 1495 2235025
+obdfilter.fs-OST0001.exports.fd00:73:20::12@tcp.stats=
+snapshot_time             1795771698.979670336 secs.nsecs
+start_time                1795707564.616891736 secs.nsecs
+elapsed_time              64134.362778600 secs.nsecs
+create                    2 samples [usecs] 3 3397 3400 11539618
+statfs                    12521 samples [usecs] 0 19 15680 27948
+get_info                  1 samples [usecs] 11010 11010 11010 121220100
+obdfilter.fs-OST0001.exports.fd00:73:20::13@tcp.stats=
+snapshot_time             1795771698.979681891 secs.nsecs
+start_time                1795707562.140352804 secs.nsecs
+elapsed_time              64136.839329087 secs.nsecs
+create                    2 samples [usecs] 2 8640 8642 74649604
+statfs                    12521 samples [usecs] 0 49 20318 73158
+get_info                  1 samples [usecs] 1559 1559 1559 2430481
+obdfilter.fs-OST0001.exports.fd00:73:20::14@tcp.stats=
+snapshot_time             1795771698.979693541 secs.nsecs
+start_time                1795707556.608766754 secs.nsecs
+elapsed_time              64142.370926787 secs.nsecs
+create                    2 samples [usecs] 1 45888 45889 2105708545
+statfs                    12521 samples [usecs] 0 14 11352 14594
+get_info                  1 samples [usecs] 1872 1872 1872 3504384
+obdfilter.fs-OST0001.exports.fd00:73:20::15@tcp.stats=
+snapshot_time             1795771698.979708252 secs.nsecs
+start_time                1795707573.150410865 secs.nsecs
+elapsed_time              64125.829297387 secs.nsecs
+create                    2 samples [usecs] 2 5125 5127 26265629
+statfs                    12521 samples [usecs] 0 19 14951 33959
+get_info                  1 samples [usecs] 7053 7053 7053 49744809
+obdfilter.fs-OST0001.exports.fd00:73:20::16@tcp.stats=
+snapshot_time             1795771698.979720262 secs.nsecs
+start_time                1795707573.093487412 secs.nsecs
+elapsed_time              64125.886232850 secs.nsecs
+create                    2 samples [usecs] 2 473 475 223733
+statfs                    12521 samples [usecs] 0 31 16934 38880
+get_info                  1 samples [usecs] 1850 1850 1850 3422500
+obdfilter.fs-OST0001.exports.fd00:73:20::17@tcp.stats=
+snapshot_time             1795771698.979731935 secs.nsecs
+start_time                1795707573.400943093 secs.nsecs
+elapsed_time              64125.578788842 secs.nsecs
+create                    2 samples [usecs] 3 317 320 100498
+statfs                    12521 samples [usecs] 0 33 34911 157379
+get_info                  1 samples [usecs] 11619 11619 11619 135001161
+obdfilter.fs-OST0001.exports.fd00:73:20::18@tcp.stats=
+snapshot_time             1795771698.979743475 secs.nsecs
+start_time                1795707572.259228951 secs.nsecs
+elapsed_time              64126.720514524 secs.nsecs
+create                    2 samples [usecs] 2 2149 2151 4618205
+statfs                    12521 samples [usecs] 0 19 23073 63363
+get_info                  1 samples [usecs] 11933 11933 11933 142396489
+ost.OSS.ost.stats=
+snapshot_time             1795771698.979793009 secs.nsecs
+start_time                1795707555.461181635 secs.nsecs
+elapsed_time              64143.518611374 secs.nsecs
+req_waittime              109 samples [usecs] 11 1591 11694 6742934
+req_qdepth                109 samples [reqs] 0 0 0 0
+req_active                109 samples [reqs] 1 10 397 2447
+req_timeout               109 samples [secs] 5 10 595 3475
+reqbuf_avail              229 samples [bufs] 63 64 14611 932269
+ost_create                32 samples [usecs] 9 45908 185425 6410329961
+ost_get_info              16 samples [usecs] 836 11950 73145 564113835
+ost_connect               34 samples [usecs] 17 11329 39173 251962401
+obd_ping                  27 samples [usecs] 12 34 508 10418
+ost.OSS.ost_io.stats=
+snapshot_time             1795771698.979877151 secs.nsecs
+start_time                1795707555.504128274 secs.nsecs
+elapsed_time              64143.475748877 secs.nsecs
+ost.OSS.ost_create.stats=
+snapshot_time             1795771698.979906507 secs.nsecs
+start_time                1795707555.462438811 secs.nsecs
+elapsed_time              64143.517467696 secs.nsecs
+req_waittime              200336 samples [usecs] 5 3997 9018760 1219974816
+req_qdepth                200336 samples [reqs] 0 1 369 369
+req_active                200336 samples [reqs] 1 2 250311 350261
+req_timeout               200336 samples [secs] 5 10 1001685 5008475
+reqbuf_avail              408829 samples [bufs] 63 64 26155786 1673386294
+ost_statfs                200336 samples [usecs] 3 3394 4131842 271794714
+ost.OSS.ost_out.stats=
+snapshot_time             1795771698.979961969 secs.nsecs
+start_time                1795707556.353175461 secs.nsecs
+elapsed_time              64142.626786508 secs.nsecs
+req_waittime              47079 samples [usecs] 8 3158 2017197 270955241
+req_qdepth                47079 samples [reqs] 0 0 0 0
+req_active                47079 samples [reqs] 1 2 47083 47091
+req_timeout               47079 samples [secs] 5 10 235405 1177125
+reqbuf_avail              94618 samples [bufs] 63 64 6054563 387429725
+mds_connect               21 samples [usecs] 9 4834 12370 39784890
+mds_statfs                46936 samples [usecs] 6 2042 1174868 86939032
+obd_ping                  14 samples [usecs] 7 37 312 8200
+out_update                108 samples [usecs] 11 2565 37691 62946903
+ost.OSS.ost_seq.stats=
+snapshot_time             1795771698.980039392 secs.nsecs
+start_time                1795707555.507828632 secs.nsecs
+elapsed_time              64143.472210760 secs.nsecs
+req_waittime              13 samples [usecs] 20 134 511 30143
+req_qdepth                13 samples [reqs] 0 0 0 0
+req_active                13 samples [reqs] 1 2 15 19
+req_timeout               13 samples [secs] 5 10 70 400
+reqbuf_avail              29 samples [bufs] 64 64 1856 118784
+seq_query                 13 samples [usecs] 15 4319 7978 30492120
+mds.MDS.mdt.stats=
+snapshot_time             1795771698.980131483 secs.nsecs
+start_time                1795707556.358939101 secs.nsecs
+elapsed_time              64142.621192382 secs.nsecs
+req_waittime              66207 samples [usecs] 5 1742 3011399 215104627
+req_qdepth                66207 samples [reqs] 0 2 417 501
+req_active                66207 samples [reqs] 1 3 112107 228235
+req_timeout               66207 samples [secs] 5 10 331070 1655700
+reqbuf_avail              141268 samples [bufs] 63 64 9040737 578581023
+mds_connect               33 samples [usecs] 19 4413 6483 19701809
+obd_ping                  66174 samples [usecs] 2 1925 1142715 86752415
+mds.MDS.mdt_fld.stats=
+snapshot_time             1795771698.980189624 secs.nsecs
+start_time                1795707557.211046007 secs.nsecs
+elapsed_time              64141.769143617 secs.nsecs
+req_waittime              168 samples [usecs] 5 212 4761 274133
+req_qdepth                168 samples [reqs] 0 1 1 1
+req_active                168 samples [reqs] 1 2 182 210
+req_timeout               168 samples [secs] 5 10 845 4275
+reqbuf_avail              341 samples [bufs] 63 64 21782 1391402
+fld_query                 168 samples [usecs] 2 100 2280 56798
+mds.MDS.mdt_io.stats=
+snapshot_time             1795771698.980265482 secs.nsecs
+start_time                1795707557.241505381 secs.nsecs
+elapsed_time              64141.738760101 secs.nsecs
+mds.MDS.mdt_out.stats=
+snapshot_time             1795771698.980298111 secs.nsecs
+start_time                1795707557.208752509 secs.nsecs
+elapsed_time              64141.771545602 secs.nsecs
+req_waittime              40704 samples [usecs] 7 3286 1700740 178486410
+req_qdepth                40704 samples [reqs] 0 0 0 0
+req_active                40704 samples [reqs] 1 1 40704 40704
+req_timeout               40704 samples [secs] 5 10 203525 1017675
+reqbuf_avail              81684 samples [bufs] 63 64 5227007 334480001
+mds_statfs                40704 samples [usecs] 5 1836 1019765 66577977
+mds.MDS.mdt_readpage.stats=
+snapshot_time             1795771698.980378799 secs.nsecs
+start_time                1795707556.359766557 secs.nsecs
+elapsed_time              64142.620612242 secs.nsecs
+mds.MDS.mdt_seqm.stats=
+snapshot_time             1795771698.980415475 secs.nsecs
+start_time                1795707557.210764832 secs.nsecs
+elapsed_time              64141.769650643 secs.nsecs
+mds.MDS.mdt_seqs.stats=
+snapshot_time             1795771698.980444227 secs.nsecs
+start_time                1795707557.210438123 secs.nsecs
+elapsed_time              64141.770006104 secs.nsecs
+mdt.fs-MDT0000.md_stats=
+snapshot_time             1795771698.980548018 secs.nsecs
+start_time                1795707557.288818433 secs.nsecs
+elapsed_time              64141.691729585 secs.nsecs
+statfs                    87640 samples [usecs] 0 63 369269 2315463
+mdt.fs-MDT0000.num_exports=31
+mdt.fs-MDT0000.exports.0@lo.stats=
+snapshot_time             1795771698.980674785 secs.nsecs
+start_time                1795707562.516270503 secs.nsecs
+elapsed_time              64136.464404282 secs.nsecs
+mdt.fs-MDT0000.exports.fd00:73:20::12@tcp.stats=
+snapshot_time             1795771698.980686000 secs.nsecs
+start_time                1795707565.705972422 secs.nsecs
+elapsed_time              64133.274713578 secs.nsecs
+statfs                    12520 samples [usecs] 0 32 42315 178783
+mdt.fs-MDT0000.exports.fd00:73:20::13@tcp.stats=
+snapshot_time             1795771698.980696713 secs.nsecs
+start_time                1795707565.275179608 secs.nsecs
+elapsed_time              64133.705517105 secs.nsecs
+statfs                    12520 samples [usecs] 1 45 50040 308898
+mdt.fs-MDT0000.exports.fd00:73:20::14@tcp.stats=
+snapshot_time             1795771698.980712889 secs.nsecs
+start_time                1795707565.790013870 secs.nsecs
+elapsed_time              64133.190699019 secs.nsecs
+statfs                    12520 samples [usecs] 0 42 29639 87487
+mdt.fs-MDT0000.exports.fd00:73:20::15@tcp.stats=
+snapshot_time             1795771698.980723767 secs.nsecs
+start_time                1795707573.026238736 secs.nsecs
+elapsed_time              64125.954485031 secs.nsecs
+statfs                    12520 samples [usecs] 1 39 37103 157961
+mdt.fs-MDT0000.exports.fd00:73:20::16@tcp.stats=
+snapshot_time             1795771698.980734487 secs.nsecs
+start_time                1795707572.959673149 secs.nsecs
+elapsed_time              64126.021061338 secs.nsecs
+statfs                    12520 samples [usecs] 1 63 42293 193887
+mdt.fs-MDT0000.exports.fd00:73:20::17@tcp.stats=
+snapshot_time             1795771698.980744836 secs.nsecs
+start_time                1795707573.268280234 secs.nsecs
+elapsed_time              64125.712464602 secs.nsecs
+statfs                    12520 samples [usecs] 1 43 55072 303728
+mdt.fs-MDT0000.exports.fd00:73:20::18@tcp.stats=
+snapshot_time             1795771698.980755255 secs.nsecs
+start_time                1795707572.148359711 secs.nsecs
+elapsed_time              64126.832395544 secs.nsecs
+statfs                    12520 samples [usecs] 0 59 112807 1084719
+ldlm.namespaces.mdt-fs-MDT0000_UUID.contended_locks=32
+ldlm.namespaces.filter-fs-OST0000_UUID.contended_locks=32
+ldlm.namespaces.filter-fs-OST0001_UUID.contended_locks=32
+ldlm.namespaces.mdt-fs-MDT0000_UUID.contention_seconds=2
+ldlm.namespaces.filter-fs-OST0000_UUID.contention_seconds=2
+ldlm.namespaces.filter-fs-OST0001_UUID.contention_seconds=2
+ldlm.namespaces.mdt-fs-MDT0000_UUID.ctime_age_limit=10
+ldlm.namespaces.filter-fs-OST0000_UUID.ctime_age_limit=10
+ldlm.namespaces.filter-fs-OST0001_UUID.ctime_age_limit=10
+ldlm.namespaces.mdt-fs-MDT0000_UUID.early_lock_cancel=0
+ldlm.namespaces.filter-fs-OST0000_UUID.early_lock_cancel=0
+ldlm.namespaces.filter-fs-OST0001_UUID.early_lock_cancel=0
+ldlm.namespaces.mdt-fs-MDT0000_UUID.lock_count=0
+ldlm.namespaces.filter-fs-OST0000_UUID.lock_count=0
+ldlm.namespaces.filter-fs-OST0001_UUID.lock_count=0
+ldlm.namespaces.mdt-fs-MDT0000_UUID.lock_timeouts=0
+ldlm.namespaces.filter-fs-OST0000_UUID.lock_timeouts=0
+ldlm.namespaces.filter-fs-OST0001_UUID.lock_timeouts=0
+ldlm.namespaces.mdt-fs-MDT0000_UUID.lock_unused_count=0
+ldlm.namespaces.filter-fs-OST0000_UUID.lock_unused_count=0
+ldlm.namespaces.filter-fs-OST0001_UUID.lock_unused_count=0
+ldlm.namespaces.mdt-fs-MDT0000_UUID.lru_max_age=600000
+ldlm.namespaces.filter-fs-OST0000_UUID.lru_max_age=600000
+ldlm.namespaces.filter-fs-OST0001_UUID.lru_max_age=600000
+ldlm.namespaces.mdt-fs-MDT0000_UUID.lru_size=800
+ldlm.namespaces.filter-fs-OST0000_UUID.lru_size=800
+ldlm.namespaces.filter-fs-OST0001_UUID.lru_size=800
+ldlm.namespaces.mdt-fs-MDT0000_UUID.max_nolock_bytes=0
+ldlm.namespaces.filter-fs-OST0000_UUID.max_nolock_bytes=0
+ldlm.namespaces.filter-fs-OST0001_UUID.max_nolock_bytes=0
+ldlm.namespaces.mdt-fs-MDT0000_UUID.max_parallel_ast=1024
+ldlm.namespaces.filter-fs-OST0000_UUID.max_parallel_ast=1024
+ldlm.namespaces.filter-fs-OST0001_UUID.max_parallel_ast=1024
+ldlm.namespaces.mdt-fs-MDT0000_UUID.resource_count=0
+ldlm.namespaces.filter-fs-OST0000_UUID.resource_count=0
+ldlm.namespaces.filter-fs-OST0001_UUID.resource_count=0
+ldlm.services.ldlm_canceld.stats=
+snapshot_time             1795771698.982591723 secs.nsecs
+start_time                1795707553.261229264 secs.nsecs
+elapsed_time              64145.721362459 secs.nsecs
+req_waittime              20 samples [usecs] 21 62 718 27484
+req_qdepth                20 samples [reqs] 0 0 0 0
+req_active                20 samples [reqs] 1 2 22 26
+req_timeout               20 samples [secs] 5 10 105 575
+reqbuf_avail              43 samples [bufs] 63 64 2743 174985
+ldlm_cancel               20 samples [usecs] 8 31 385 8507
+ldlm.services.ldlm_cbd.stats=
+snapshot_time             1795771698.982666575 secs.nsecs
+start_time                1795707553.260848609 secs.nsecs
+elapsed_time              64145.721817966 secs.nsecs
+req_waittime              2 samples [usecs] 36 67 103 5785
+req_qdepth                2 samples [reqs] 0 0 0 0
+req_active                2 samples [reqs] 1 1 2 2
+req_timeout               2 samples [secs] 5 10 15 125
+reqbuf_avail              6 samples [bufs] 1 1 6 6
+ldlm_bl_callback          2 samples [usecs] 19 21 40 802
+mdd.fs-MDT0000.changelog_users=
+current_index: 0
+ID                            index (idle) mask
+qmt.fs-QMT0000.dt-0x0.glb-usr=
+global_pool0_dt_usr
+- id:      0
+  limits:  { hard:            0, soft:            0, granted:            0, time:          604800 }
+qmt.fs-QMT0000.md-0x0.glb-usr=
+global_pool0_md_usr
+- id:      0
+  limits:  { hard:            0, soft:            0, granted:            0, time:          604800 }
+qmt.fs-QMT0000.dt-0x0.glb-prj=
+global_pool0_dt_prj
+- id:      0
+  limits:  { hard:            0, soft:            0, granted:            0, time:          604800 }
+qmt.fs-QMT0000.md-0x0.glb-prj=
+global_pool0_md_prj
+- id:      0
+  limits:  { hard:            0, soft:            0, granted:            0, time:          604800 }
+qmt.fs-QMT0000.dt-0x0.glb-grp=
+global_pool0_dt_grp
+- id:      0
+  limits:  { hard:            0, soft:            0, granted:            0, time:          604800 }
+qmt.fs-QMT0000.md-0x0.glb-grp=
+global_pool0_md_grp
+- id:      0
+  limits:  { hard:            0, soft:            0, granted:            0, time:          604800 }
+nodemap.default.dt_stats=
+snapshot_time             1795771698.983532974 secs.nsecs
+start_time                1795707457.405298920 secs.nsecs
+elapsed_time              64241.578234054 secs.nsecs
+nodemap.default.md_stats=
+snapshot_time             1795771698.983566193 secs.nsecs
+start_time                1795707416.596230856 secs.nsecs
+elapsed_time              64282.387335337 secs.nsecs
+obdfilter.fs-OST0000.recovery_status=
+status: COMPLETE
+recovery_start: 1795707557
+recovery_duration: 16
+completed_clients: 2/2
+replayed_requests: 0
+last_transno: 4294967296
+VBR: DISABLED
+IR: DISABLED
+obdfilter.fs-OST0001.recovery_status=
+status: COMPLETE
+recovery_start: 1795707556
+recovery_duration: 0
+completed_clients: 1/1
+replayed_requests: 0
+last_transno: 4294967296
+VBR: DISABLED
+IR: DISABLED
+mdt.fs-MDT0000.recovery_status=
+status: COMPLETE
+recovery_start: 1795707565
+recovery_duration: 33
+completed_clients: 7/7
+replayed_requests: 0
+last_transno: 4294967334
+VBR: DISABLED
+IR: DISABLED
