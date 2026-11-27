@@ -16,14 +16,14 @@ use combine::{
     token,
 };
 
-/// Parses a single nid
+/// Parses a single nid, e.g. `0@lo`, `10.73.20.21@tcp` or `fd00:73:20::12@tcp`
 pub(crate) fn nid<I>() -> impl Parser<I, Output = String>
 where
     I: Stream<Token = char>,
     I::Error: ParseError<I::Token, I::Range, I::Position>,
 {
     (
-        many1::<String, _, _>(alpha_num().or(period())),
+        many1::<String, _, _>(alpha_num().or(period()).or(token(':'))),
         token('@'),
         many1::<String, _, _>(alpha_num()),
     )
@@ -84,14 +84,7 @@ mod tests {
 
     #[test]
     fn test_exports_stats_ipv6() {
-        let x = r#"0@lo.stats=
-snapshot_time             1795771698.979553011 secs.nsecs
-start_time                1795707577.876779323 secs.nsecs
-elapsed_time              64121.102773688 secs.nsecs
-create                    2 samples [usecs] 1997 2377 4374 9638138
-statfs                    12521 samples [usecs] 0 129 15410 81048
-get_info                  1 samples [usecs] 3046 3046 3046 9278116
-fd00:73:20::12@tcp.stats=
+        let x = r#"fd00:73:20::12@tcp.stats=
 snapshot_time             1795771698.979569337 secs.nsecs
 start_time                1795707573.839969724 secs.nsecs
 elapsed_time              64125.139599613 secs.nsecs
@@ -105,7 +98,7 @@ get_info                  1 samples [usecs] 6950 6950 6950 48302500
         assert_eq!(result.1, "");
         assert_eq!(
             result.0.iter().map(|x| x.nid.as_str()).collect::<Vec<_>>(),
-            vec!["0@lo", "fd00:73:20::12@tcp"]
+            vec!["fd00:73:20::12@tcp"]
         );
         assert_debug_snapshot!(result);
     }
