@@ -1,3 +1,10 @@
+prometheus-lustrefs-exporter (0.12.8-0.1) unstable; urgency=medium
+
+  * Support IPv6 NIDs
+  * Listen on IPv6 (::) by default
+
+ -- EMF Team <emf@whamcloud.com>  Mon, 30 Nov 2026 13:08:21 +0100
+
 prometheus-lustrefs-exporter (0.12.7-0.1) unstable; urgency=medium
 
   * Add metrics for osc.*.state.current_state
