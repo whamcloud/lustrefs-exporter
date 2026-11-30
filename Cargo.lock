@@ -1311,7 +1311,7 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "lustre_collector"
-version = "0.12.7"
+version = "0.12.8"
 dependencies = [
  "clap",
  "combine",
@@ -1331,7 +1331,7 @@ dependencies = [
 
 [[package]]
 name = "lustrefs-exporter"
-version = "0.12.7"
+version = "0.12.8"
 dependencies = [
  "axum",
  "clap",
