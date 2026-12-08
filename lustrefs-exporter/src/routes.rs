@@ -58,6 +58,9 @@ pub struct ExporterConfig {
     pub histogram_encoding: HistogramEncoding,
     pub extended_client_metrics: bool,
     pub page_size: u64,
+    /// Honor the server-only `jobstats` and `reset_mdt_md_stats` query
+    /// parameters. When false they are ignored and the endpoint is read-only.
+    pub server_query_params: bool,
 }
 
 impl Default for ExporterConfig {
@@ -67,6 +70,7 @@ impl Default for ExporterConfig {
             histogram_encoding: HistogramEncoding::default(),
             extended_client_metrics: false,
             page_size: crate::host::page_size(),
+            server_query_params: true,
         }
     }
 }
@@ -338,7 +342,13 @@ pub async fn scrape(
         Metrics::new(config.client_labels, config.histogram_encoding, extended);
     let mut set = HashSet::new();
 
-    if params.jobstats {
+    let jobstats = params.jobstats && config.server_query_params;
+    let reset_mdt_md_stats_requested = params.reset_mdt_md_stats && config.server_query_params;
+    if !config.server_query_params && (params.jobstats || params.reset_mdt_md_stats) {
+        tracing::debug!("Ignoring server-only query parameters");
+    }
+
+    if jobstats {
         match spawn_piped(jobstats_metrics_cmd(), "lctl get_param job_stats") {
             Ok((child, reader)) => {
                 let (metrics, truncated) =
@@ -379,7 +389,7 @@ pub async fn scrape(
     child.finish(&opentelemetry_metrics).await?;
 
     // Reset md_stats if requested (after collection)
-    if params.reset_mdt_md_stats {
+    if reset_mdt_md_stats_requested {
         reset_mdt_md_stats().await?;
     }
 
