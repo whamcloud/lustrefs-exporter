@@ -3,8 +3,7 @@
 // license that can be found in the LICENSE file.
 
 use clap::Parser;
-use lustrefs_exporter::{Error, dump_stats, routes::app};
-use std::net::SocketAddr;
+use lustrefs_exporter::{Error, dump_stats, listener, routes::app};
 
 const LUSTREFS_EXPORTER_PORT: &str = "32221";
 
@@ -28,11 +27,9 @@ async fn main() -> Result<(), Error> {
     if opts.dump {
         dump_stats().await?;
     } else {
-        let addr = SocketAddr::from(([0, 0, 0, 0], opts.port));
+        let listener = listener::bind(opts.port).await?;
 
-        tracing::info!("Listening on http://{addr}/metrics");
-
-        let listener = tokio::net::TcpListener::bind(("0.0.0.0", opts.port)).await?;
+        tracing::info!("Listening on http://{}/metrics", listener.local_addr()?);
 
         axum::serve(listener, app()).await?;
     }

@@ -6,7 +6,7 @@ resolver = "3"
 authors = ["EMF Team <emf@whamcloud.com>"]
 edition = "2024"
 license = "MIT"
-version = "0.12.7"
+version = "0.12.8"
 
 [workspace.lints.rust]
 unreachable_pub = "deny"
@@ -19,7 +19,7 @@ unwrap_used = "warn"
 [workspace.dependencies]
 axum = "0.8"
 clap = "4"
-combine = "=4.6.7"
+combine = "4.6.7"
 commandeer-test = "0.1.1"
 const_format = "0.2"
 criterion = "0.7"

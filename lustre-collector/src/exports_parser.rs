@@ -16,14 +16,14 @@ use combine::{
     token,
 };
 
-/// Parses a single nid
+/// Parses a single nid, e.g. `0@lo`, `10.73.20.21@tcp` or `fd00:73:20::12@tcp`
 pub(crate) fn nid<I>() -> impl Parser<I, Output = String>
 where
     I: Stream<Token = char>,
     I::Error: ParseError<I::Token, I::Range, I::Position>,
 {
     (
-        many1::<String, _, _>(alpha_num().or(period())),
+        many1::<String, _, _>(alpha_num().or(period()).or(token(':'))),
         token('@'),
         many1::<String, _, _>(alpha_num()),
     )
@@ -53,4 +53,53 @@ where
     I::Error: ParseError<I::Token, I::Range, I::Position>,
 {
     (many(exports_stat())).map(|x| x)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use combine::parser::EasyParser;
+    use insta::assert_debug_snapshot;
+
+    #[test]
+    fn test_nid_ipv4() {
+        let result = nid().easy_parse("10.73.20.21@tcp.stats=");
+
+        assert_eq!(result, Ok(("10.73.20.21@tcp".to_string(), ".stats=")));
+    }
+
+    #[test]
+    fn test_nid_lo() {
+        let result = nid().easy_parse("0@lo.stats=");
+
+        assert_eq!(result, Ok(("0@lo".to_string(), ".stats=")));
+    }
+
+    #[test]
+    fn test_nid_ipv6() {
+        let result = nid().easy_parse("fd00:73:20::12@tcp.stats=");
+
+        assert_eq!(result, Ok(("fd00:73:20::12@tcp".to_string(), ".stats=")));
+    }
+
+    #[test]
+    fn test_exports_stats_ipv6() {
+        let x = r#"fd00:73:20::12@tcp.stats=
+snapshot_time             1795771698.979569337 secs.nsecs
+start_time                1795707573.839969724 secs.nsecs
+elapsed_time              64125.139599613 secs.nsecs
+create                    2 samples [usecs] 3 428 431 183193
+statfs                    12521 samples [usecs] 0 26 15661 28293
+get_info                  1 samples [usecs] 6950 6950 6950 48302500
+"#;
+
+        let result = exports_stats().easy_parse(x).unwrap();
+
+        assert_eq!(result.1, "");
+        assert_eq!(
+            result.0.iter().map(|x| x.nid.as_str()).collect::<Vec<_>>(),
+            vec!["fd00:73:20::12@tcp"]
+        );
+        assert_debug_snapshot!(result);
+    }
 }

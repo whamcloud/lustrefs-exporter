@@ -16,7 +16,7 @@ use combine::{
     stream::Stream,
     token,
 };
-use std::{collections::BTreeMap, ops::Add};
+use std::collections::BTreeMap;
 
 pub(crate) const EXPORTS: &str = "exports";
 
@@ -61,7 +61,7 @@ where
         choice((
             newline()
                 .with(sep_end_by(attempt(is_client()), newline()))
-                .map(|xs: Vec<_>| xs.into_iter().fold(0, Add::add)),
+                .map(|xs: Vec<_>| xs.into_iter().sum::<u64>()),
             attempt(is_client()).skip(newline()),
         )),
     )
@@ -138,6 +138,13 @@ mod test {
             .unwrap();
 
         assert_debug_snapshot!(result)
+    }
+
+    #[test]
+    fn test_export_param_ipv6() {
+        let result = mdt_interface().easy_parse("mdt.fs-MDT0000.exports.fd00:73:20::12@tcp.uuid=");
+
+        assert_eq!(result, Ok(("fs-MDT0000".to_string(), "")));
     }
 
     #[test]

@@ -1,0 +1,65 @@
+---
+source: lustre-collector/src/exports_parser.rs
+expression: result
+---
+(
+    [
+        ExportStats {
+            nid: "fd00:73:20::12@tcp",
+            stats: [
+                Stat {
+                    name: "create",
+                    units: "usecs",
+                    samples: 2,
+                    min: Some(
+                        3,
+                    ),
+                    max: Some(
+                        428,
+                    ),
+                    sum: Some(
+                        431,
+                    ),
+                    sumsquare: Some(
+                        183193,
+                    ),
+                },
+                Stat {
+                    name: "statfs",
+                    units: "usecs",
+                    samples: 12521,
+                    min: Some(
+                        0,
+                    ),
+                    max: Some(
+                        26,
+                    ),
+                    sum: Some(
+                        15661,
+                    ),
+                    sumsquare: Some(
+                        28293,
+                    ),
+                },
+                Stat {
+                    name: "get_info",
+                    units: "usecs",
+                    samples: 1,
+                    min: Some(
+                        6950,
+                    ),
+                    max: Some(
+                        6950,
+                    ),
+                    sum: Some(
+                        6950,
+                    ),
+                    sumsquare: Some(
+                        48302500,
+                    ),
+                },
+            ],
+        },
+    ],
+    "",
+)

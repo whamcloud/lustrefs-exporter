@@ -6,6 +6,7 @@ pub mod brw_stats;
 pub mod controller;
 pub mod host;
 pub mod jobstats;
+pub mod listener;
 pub mod llite;
 pub mod lnet;
 pub mod metrics;

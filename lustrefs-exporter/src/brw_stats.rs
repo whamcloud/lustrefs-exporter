@@ -746,7 +746,7 @@ pub fn build_target_stats(
                     ("component", x.kind.to_prom_label().to_string()),
                     ("target", x.target.to_string()),
                 ])
-                .set(x.value as u64);
+                .set(u64::from(x.value));
         }
         TargetStats::OspMaxCreateCount(x) => {
             metrics
