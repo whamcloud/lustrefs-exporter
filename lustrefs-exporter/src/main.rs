@@ -3,9 +3,7 @@
 // license that can be found in the LICENSE file.
 
 use clap::Parser;
-use lustrefs_exporter::{Error, dump_stats, routes::app};
-use std::net::{Ipv4Addr, Ipv6Addr};
-use tokio::net::TcpListener;
+use lustrefs_exporter::{Error, dump_stats, listener, routes::app};
 
 const LUSTREFS_EXPORTER_PORT: &str = "32221";
 
@@ -29,17 +27,7 @@ async fn main() -> Result<(), Error> {
     if opts.dump {
         dump_stats().await?;
     } else {
-        let listener = match TcpListener::bind((Ipv6Addr::UNSPECIFIED, opts.port)).await {
-            Ok(listener) => listener,
-            Err(e) => {
-                tracing::warn!(
-                    "Could not listen on [::]:{}: {e}. Listening on IPv4 only",
-                    opts.port
-                );
-
-                TcpListener::bind((Ipv4Addr::UNSPECIFIED, opts.port)).await?
-            }
-        };
+        let listener = listener::bind(opts.port).await?;
 
         tracing::info!("Listening on http://{}/metrics", listener.local_addr()?);
 
