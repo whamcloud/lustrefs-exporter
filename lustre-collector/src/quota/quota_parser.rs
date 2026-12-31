@@ -17,7 +17,7 @@ use combine::{
         char::{newline, spaces, string},
         repeat::take_until,
     },
-    token,
+    token, unexpected_any, value,
 };
 
 pub(crate) const USR_QUOTAS: &str = "usr";
@@ -55,7 +55,16 @@ where
                     .map(|x| Target(x.to_string())),
             ),
         )),
-        target(),
+        // A pool name may contain a dot, as `lctl pool_new` accepts one.
+        // The name then runs up to the ".glb-" that starts the quota
+        // file name, so a name with a dot does not shift the fields.
+        take_until::<String, _, _>(attempt(string(".glb-"))).then(|name: String| {
+            if name.is_empty() {
+                unexpected_any("empty pool name").right()
+            } else {
+                value(Target(name)).left()
+            }
+        }),
     )
 }
 
@@ -248,7 +257,7 @@ where
 
 #[cfg(test)]
 mod tests {
-    use crate::quota::quota_parser::{params, quota_stats, quota_stats_osd};
+    use crate::quota::quota_parser::{params, qmt_parse, quota_stats, quota_stats_osd};
     use combine::Parser as _;
 
     #[test]
@@ -325,5 +334,39 @@ usr_accounting:
             },
         ]
         "###);
+    }
+
+    #[test]
+    fn test_qmt_pool_name_with_dot() {
+        use crate::types::{Record, TargetStats};
+
+        for (name, pool) in [
+            ("good_name", "good_name"),
+            ("bad.name", "bad.name"),
+            ("a.b", "a.b"),
+        ] {
+            let x = format!(
+                "ai400x3-QMT0000.dt-{name}.glb-usr=\nglobal_pool0_dt_usr\n- id:      0\n  limits:  {{ hard: 0, soft: 0, granted: 0, time: 604800 }}\n"
+            );
+
+            let (record, rest) = qmt_parse().parse(x.as_str()).unwrap();
+
+            assert_eq!(rest, "");
+
+            let Record::Target(TargetStats::QuotaStats(stat)) = record else {
+                panic!("not a quota record: {record:?}");
+            };
+
+            assert_eq!(stat.pool, pool);
+            assert_eq!(stat.manager, "dt");
+            assert_eq!(stat.target.0, "ai400x3-QMT0000");
+        }
+    }
+
+    #[test]
+    fn test_qmt_pool_name_empty_is_rejected() {
+        let x = "ai400x3-QMT0000.dt-.glb-usr=\nglobal_pool0_dt_usr\n- id:      0\n  limits:  { hard: 0, soft: 0, granted: 0, time: 1 }\n";
+
+        assert!(qmt_parse().parse(x).is_err());
     }
 }
